@@ -23,3 +23,11 @@
 ```
 Erlang Code -> Compiler / HiPE -> .beam Bytecode -> BEAM VM -> Native code
 ```
+
+# Elixir
+
+## Adds things missing in Erlang
+* Metaprogramming, added via Macros
+* Polymorphism, added via Protocols
+* Friendlier syntax
+* Better build tools: Mix and Hex
