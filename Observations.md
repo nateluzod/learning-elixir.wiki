@@ -6,3 +6,4 @@
 * No loops?
  * Lack of immutability prevents this
  * There are better, purely functional alternatives like recursion
+* Parens around arguments are optional 🤔 
