@@ -6,4 +6,6 @@
 * No loops?
  * Lack of immutability prevents this
  * There are better, purely functional alternatives like recursion
-* Parens around arguments are optional 🤔 
+* Parens around arguments are optional
+* Streams, 'lazy' version of an enum - generally more efficient
+* Lots of enum methods in [example](http://elixirschool.com/lessons/basics/enum/) aren't available in Elixir < 1.4, check docs before trying
